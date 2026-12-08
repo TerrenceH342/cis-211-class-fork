@@ -286,6 +286,7 @@ textarea {
     max-width: min(100vw, 1440px);
     margin: 0;
     justify-self: start;
+    grid-column: 1 / -1;
     box-sizing: border-box;
     background-color: var(--bg);
 }
