@@ -283,9 +283,9 @@ textarea {
     padding: 48px 24px;
     width: 100%;
     min-width: 0;
-    max-width: min(100vw, 1440px);
+    max-width: 100%;
     margin: 0;
-    justify-self: start;
+    justify-self: stretch;
     grid-column: 1 / -1;
     box-sizing: border-box;
     background-color: var(--bg);
@@ -300,6 +300,7 @@ textarea {
 
 .testimonial .testimonialImg img {
     width: 100%;
+    max-width: 100%;
     height: auto;
     display: block;
 }
@@ -314,6 +315,9 @@ textarea {
 }
 
 .testimonial blockquote {
+    width: 100%;
+    max-width: 100%;
+    overflow-wrap: break-word;
     font-family: var(--font-display);
     font-size: 28px;
     font-weight: 500;
@@ -338,48 +342,50 @@ textarea {
 
 /* Testimonial - Tablet */
 @media (min-width: 768px) {
-    .testimonial {
-        flex-direction: row;
-        align-items: center;
-        gap: 6%;
-        padding: 64px 24px;
-    }
+  .testimonial {
+    flex-direction: row;
+    align-items: center;
+    gap: 32px;
+    padding: 64px 24px;
+  }
 
-    .testimonial blockquote {
-        font-size: 26px;
-        margin-bottom: 32px;
-    }
+  .testimonial .testimonialImg,
+  .testimonial .testimonialText {
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: 50%;
+  }
 
-    .testimonial .testimonialImg {
-        max-width: 60%;
-        margin: 0 auto;
-    }
+  .testimonial blockquote {
+    font-size: 26px;
+    margin-bottom: 32px;
+  }
 
-    .testimonial .quoteMark {
-        margin-bottom: 32px;
-    }
+  .testimonial .quoteMark {
+    margin-bottom: 32px;
+  }
 }
 
 /* Testimonial - Desktop */
 @media (min-width: 1024px) {
-    .testimonial {
-        gap: 10%;
-        padding: 100px 32px;
-    }
+  .testimonial {
+    gap: 48px;
+    padding: 100px 32px;
+  }
 
-    .testimonial .testimonialImg {
-        max-width: 612px;
-        margin: 0;
-    }
+  .testimonial .testimonialImg {
+    max-width: 612px;
+    margin: 0;
+  }
 
-    .testimonial .testimonialText {
-        max-width: 440px;
-    }
+  .testimonial .testimonialText {
+    max-width: 440px;
+  }
 
-    .testimonial blockquote {
-        font-size: clamp(24px, 3vw, 40px);
-        margin-bottom: 48px;
-    }
+  .testimonial blockquote {
+    font-size: clamp(24px, 3vw, 40px);
+    margin-bottom: 48px;
+  }
 }
 
 /*Container*/
